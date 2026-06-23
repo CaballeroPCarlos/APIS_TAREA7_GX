@@ -6,7 +6,7 @@ export async function GET() {
   const pedidos =
     await prisma.pedido.findMany({
       orderBy: {
-        id: "desc"
+        id: "asc"
       }
     });
 

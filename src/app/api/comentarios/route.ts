@@ -6,7 +6,7 @@ export async function GET() {
   const comentarios =
     await prisma.comentario.findMany({
       orderBy: {
-        id: "desc"
+        id: "asc"
       }
     });
 
